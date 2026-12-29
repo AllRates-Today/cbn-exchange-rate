@@ -32,49 +32,49 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Central Bank of Nigeria (the API currently flags this table as stale) — 39 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-29 by Central Bank of Nigeria — 39 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | NGN | buy | 380.2064 |
-| AED | NGN | middle | 380.3425 |
-| AED | NGN | sell | 380.4786 |
-| CHF | NGN | buy | 1616.4602 |
-| CHF | NGN | middle | 1617.039 |
-| CHF | NGN | sell | 1617.6178 |
-| CNY | NGN | buy | 205.9827 |
-| CNY | NGN | middle | 206.0565 |
-| CNY | NGN | sell | 206.1302 |
-| DKK | NGN | buy | 199.9284 |
-| DKK | NGN | middle | 200 |
-| DKK | NGN | sell | 200.0716 |
-| EUR | NGN | buy | 1494.6311 |
-| EUR | NGN | middle | 1495.1663 |
-| EUR | NGN | sell | 1495.7014 |
-| GBP | NGN | buy | 1785.793 |
-| GBP | NGN | middle | 1786.4324 |
-| GBP | NGN | sell | 1787.0718 |
-| JPY | NGN | buy | 8.6223 |
-| JPY | NGN | middle | 8.6253 |
-| JPY | NGN | sell | 8.6284 |
-| SAR | NGN | buy | 372.1809 |
-| SAR | NGN | middle | 372.3142 |
-| SAR | NGN | sell | 372.4474 |
-| USD | NGN | buy | 1396.46 |
-| USD | NGN | middle | 1396.96 |
-| USD | NGN | sell | 1397.46 |
-| XDR | NGN | buy | 1853.9403 |
-| XDR | NGN | middle | 1854.6041 |
-| XDR | NGN | sell | 1855.2679 |
-| XOF | NGN | buy | 2.2581 |
-| XOF | NGN | middle | 2.2681 |
-| XOF | NGN | sell | 2.2781 |
-| XUA | NGN | buy | 1856.4913 |
-| XUA | NGN | middle | 1857.156 |
+| AED | NGN | buy | 378.4304 |
+| AED | NGN | middle | 378.5665 |
+| AED | NGN | sell | 378.7027 |
+| CHF | NGN | buy | 1603.1131 |
+| CHF | NGN | middle | 1603.6899 |
+| CHF | NGN | sell | 1604.2666 |
+| CNY | NGN | buy | 208.287 |
+| CNY | NGN | middle | 208.3619 |
+| CNY | NGN | sell | 208.4368 |
+| DKK | NGN | buy | 198.336 |
+| DKK | NGN | middle | 198.4074 |
+| DKK | NGN | sell | 198.4787 |
+| EUR | NGN | buy | 1482.7444 |
+| EUR | NGN | middle | 1483.2778 |
+| EUR | NGN | sell | 1483.8112 |
+| GBP | NGN | buy | 1776.847 |
+| GBP | NGN | middle | 1777.4862 |
+| GBP | NGN | sell | 1778.1254 |
+| JPY | NGN | buy | 8.5401 |
+| JPY | NGN | middle | 8.5432 |
+| JPY | NGN | sell | 8.5462 |
+| SAR | NGN | buy | 370.3238 |
+| SAR | NGN | middle | 370.457 |
+| SAR | NGN | sell | 370.5902 |
+| USD | NGN | buy | 1389.8991 |
+| USD | NGN | middle | 1390.3991 |
+| USD | NGN | sell | 1390.8991 |
+| XDR | NGN | buy | 1845.369 |
+| XDR | NGN | middle | 1846.0329 |
+| XDR | NGN | sell | 1846.6967 |
+| XOF | NGN | buy | 2.2576 |
+| XOF | NGN | middle | 2.2676 |
+| XOF | NGN | sell | 2.2776 |
+| XUA | NGN | buy | 1856.485 |
+| XUA | NGN | middle | 1857.1529 |
 | XUA | NGN | sell | 1857.8207 |
-| ZAR | NGN | buy | 78.7164 |
-| ZAR | NGN | middle | 78.7446 |
-| ZAR | NGN | sell | 78.7727 |
+| ZAR | NGN | buy | 77.8049 |
+| ZAR | NGN | middle | 77.8329 |
+| ZAR | NGN | sell | 77.8609 |
 
 </details>
 
